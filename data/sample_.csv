@@ -1,0 +1,15 @@
+﻿id,marka,seri,model,yil,kilometre,vites_tipi,yakit_tipi,kasa_tipi,renk,motor_hacmi,motor_gucu,degisen_sayisi,boyali_sayisi,kimden,fiyat
+1,Honda,Jazz,1.3 Elegance,2018,62000,Otomatik,Benzin,Hatchback/5,Gri,1318,102,0,0,Galeriden,1289900
+2,Renault,Clio,1.5 dCi Joy,2014,147000,Düz,Dizel,Station wagon,Beyaz,1461,75,0,6,Galeriden,679000
+3,Renault,Megane,1.3 TCe Joy Comfort,2022,46000,Yarı Otomatik,Benzin,Sedan,Beyaz,1332,140,0,0,Galeriden,1425000
+4,Volkswagen,Polo,1.4 TDi Comfortline,2015,165000,Yarı Otomatik,Dizel,Hatchback/5,Beyaz,1422,90,0,4,Galeriden,889750
+5,Mercedes - Benz,C,C 200 AMG,2023,55000,Otomatik,Hibrit,Sedan,Gri,1496,204,0,0,Sahibinden,4185000
+6,Fiat,Linea,1.3 Multijet Active Plus,2014,205000,Düz,Dizel,Sedan,Beyaz,1248,95,2,0,Galeriden,495000
+7,Renault,Symbol,1.5 dCi Joy,2018,175000,Düz,Dizel,Sedan,Beyaz,1461,90,0,4,Galeriden,740000
+8,Nissan,Micra,1.2 Tekna,2006,205000,Otomatik,Benzin,Hatchback/5,Kırmızı,1240,80,2,3,Galeriden,619999
+9,BMW,1 Serisi,118i Joy Plus,2015,171000,Otomatik,Benzin,Hatchback/5,Beyaz,1499,136,1,1,Galeriden,1115000
+10,Peugeot,301,1.6 HDi Active,2015,214000,Düz,Dizel,Sedan,Beyaz,1560,93,1,5,Galeriden,547000
+11,Renault,Megane,1.5 Blue DCI Touch,2020,170000,Yarı Otomatik,Dizel,Sedan,Beyaz,1461,115,0,0,Galeriden,1179000
+12,Volvo,V40,1.6 D Premium,2014,114000,Yarı Otomatik,Dizel,Hatchback/5,Siyah,1560,115,0,0,Galeriden,1249900
+13,Renault,Megane,1.3 TCe Joy,2021,41000,Yarı Otomatik,Benzin,Sedan,Beyaz,1332,140,0,0,Galeriden,1396000
+14,Renault,Megane,1.3 TCe Icon,2025,11500,Yarı Otomatik,Benzin,Sedan,Gri,1332,140,0,0,Galeriden,1899000
