@@ -13,7 +13,7 @@ def get_details(url):
         driver.get(url)
         # Safe sleep time for full page load (Critical for bypassing anti-bot systems)
         time.sleep(random.uniform(5, 7))
-        data = {'Listing_URL': url}
+        data = {}
 
         # --- ROBUST PRICE EXTRACTION SYSTEM ---
         price_found = False
