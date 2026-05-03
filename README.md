@@ -1,4 +1,4 @@
-#Bu repo eğitim ve öğrenme amaçlıdır. Toplanan veriler sadece örnek amaçlı olup ticari kullanım için değildir.
+> **Educational Purpose Only**: This repository is for learning and demonstration purposes. The data is collected for example only and not for commercial use.
 ---
 # Used Car Data Pipeline
 
