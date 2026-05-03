@@ -1,3 +1,5 @@
+#Bu repo eğitim ve öğrenme amaçlıdır. Toplanan veriler sadece örnek amaçlı olup ticari kullanım için değildir.
+---
 # Used Car Data Pipeline
 
 A web scraping and data preprocessing pipeline designed to collect used car listings from dynamic web pages for data analysis and machine learning applications.
